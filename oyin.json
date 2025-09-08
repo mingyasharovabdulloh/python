@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "ism": "Ali",
+    "yosh": 24,
+    "jamoa": "Sherlar",
+    "ballar": 30
+  },
+  {
+    "id": 2,
+    "ism": "Bekzod",
+    "yosh": 27,
+    "jamoa": "Qoplonlar",
+    "ballar": 45
+  },
+  {
+    "id": 3,
+    "ism": "Diyor",
+    "yosh": 22,
+    "jamoa": "Burgutlar",
+    "ballar": 38
+  },
+  {
+    "id": 4,
+    "ism": "Jasur",
+    "yosh": 25,
+    "jamoa": "Sherlar",
+    "ballar": 41
+  },
+  {
+    "id": 5,
+    "ism": "Kamron",
+    "yosh": 23,
+    "jamoa": "Qoplonlar",
+    "ballar": 35
+  },
+  {
+    "id": 6,
+    "ism": "Mirjalol",
+    "yosh": 26,
+    "jamoa": "Burgutlar",
+    "ballar": 49
+  },
+  {
+    "id": 7,
+    "ism": "Sardor",
+    "yosh": 21,
+    "jamoa": "Sherlar",
+    "ballar": 28
+  }
+]
