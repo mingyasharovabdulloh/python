@@ -1,5 +1,9 @@
 def get_phone_number(contacts: dict[str, str], search_name: str) -> str:
-    	pass
+    if search_name in contacts:
+        print(contacts[search_name])
+    else:
+        print("Topilmadi")
+			
 
 contacts = {
     "Ali": "+998901112233",

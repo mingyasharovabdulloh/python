@@ -1,10 +1,6 @@
-def get_phone_number(contacts: dict[str, str], search_name: str) -> str:
-    	pass
+def sort_products_by_name(products: list) -> list:
+	return sorted(products, key=lambda x: x[1])
 
-contacts = {
-    "Ali": "+998901112233",
-    "Vali": "+998909998877",
-    "Hasan": "+998938889900"
-}
-search_name = "Vali"
-print(get_phone_number(contacts, search_name))
+products = [("ID123", "Olma", 10), ("ID101", "Banan", 5), ("ID150", "Anor", 8)]
+print(sort_products_by_name(products))
+
